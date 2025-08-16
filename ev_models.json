@@ -1,0 +1,22 @@
+{
+  "Tata Nexon EV": { "range_km": 312, "battery_kwh": 30.2 },
+  "Tata Nexon EV Max": { "range_km": 437, "battery_kwh": 40.5 },
+  "Tata Tiago EV": { "range_km": 315, "battery_kwh": 24.0 },
+  "MG ZS EV": { "range_km": 419, "battery_kwh": 44.5 },
+  "Hyundai Kona Electric": { "range_km": 452, "battery_kwh": 39.2 },
+  "Mahindra XUV400": { "range_km": 456, "battery_kwh": 39.4 },
+  "BYD Atto 3": { "range_km": 521, "battery_kwh": 60.5 },
+  "BYD e6": { "range_km": 415, "battery_kwh": 71.7 },
+  "Kia EV6": { "range_km": 528, "battery_kwh": 77.4 },
+  "Kia EV9": { "range_km": 541, "battery_kwh": 99.8 },
+  "Mercedes EQB": { "range_km": 423, "battery_kwh": 66.5 },
+  "Mercedes EQC": { "range_km": 471, "battery_kwh": 80.0 },
+  "BMW i4": { "range_km": 590, "battery_kwh": 83.9 },
+  "BMW iX": { "range_km": 425, "battery_kwh": 76.6 },
+  "Audi e-tron GT": { "range_km": 488, "battery_kwh": 85.0 },
+  "Audi Q8 e-tron": { "range_km": 582, "battery_kwh": 114.0 },
+  "Porsche Taycan": { "range_km": 504, "battery_kwh": 93.4 },
+  "Volvo XC40 Recharge": { "range_km": 418, "battery_kwh": 78.0 },
+  "Jaguar I-PACE": { "range_km": 470, "battery_kwh": 90.0 },
+  "Tesla Model 3": { "range_km": 602, "battery_kwh": 82.0 }
+}

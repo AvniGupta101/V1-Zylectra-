@@ -1,0 +1,2142 @@
+[
+  {
+    "id": 1,
+    "name": "Gg",
+    "address": "E-37, Phase 8, Industrial Area, Sahibzada Ajit Singh Nagar, Punjab 160071",
+    "latitude": 30.707819,
+    "longitude": 76.703189,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 18.74
+  },
+  {
+    "id": 2,
+    "name": "Rudrapur",
+    "address": "Dipshikha METI School",
+    "latitude": 25.757109,
+    "longitude": 88.55235,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 10.58
+  },
+  {
+    "id": 3,
+    "name": "Opposite K M Tank",
+    "address": "Opposite K M Tank, Laheriasarai, Darbhanga, Bihar 846001, India",
+    "latitude": 26.114442,
+    "longitude": 85.905858,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 8.92
+  },
+  {
+    "id": 4,
+    "name": "Delta Fast EV Charging Station (SC)",
+    "address": "International Finance Centre, Kadampukur Village, Newtown, New Town, West Bengal 700156, India",
+    "latitude": 22.599506,
+    "longitude": 88.471701,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 22.15
+  },
+  {
+    "id": 5,
+    "name": "TML Ananya Auto Slow Charger",
+    "address": "Khagaul Rd, Balaji Nagar, Danapur Nizamat, Mobarakpur-Raghurampur, Bihar 801503, India",
+    "latitude": 25.613056,
+    "longitude": 85.041573,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 12.4
+  },
+  {
+    "id": 6,
+    "name": "Navya EV Charging Bolt SC",
+    "address": "Satsang Viharlane, Amgola Road, Mahammadpur Kazi, Satsang Vihar, Muzaffarpur, Bihar 842002, India",
+    "latitude": 26.114316,
+    "longitude": 85.390118,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 13.88
+  },
+  {
+    "id": 7,
+    "name": "Okinawa Solitaire Auto showroom Bolt SC",
+    "address": "NH18, Ashok Nagar Sector-2, Dhanbad, Jharkhand 828127, India",
+    "latitude": 23.826038,
+    "longitude": 86.490523,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 7.56
+  },
+  {
+    "id": 8,
+    "name": "Biswajit Sarkar Bolt SC",
+    "address": "Delhi - Kolkata Hwy, Benachity, Durgapur, West Bengal 713213, India",
+    "latitude": 23.548033,
+    "longitude": 87.273821,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 9.33
+  },
+  {
+    "id": 9,
+    "name": "Mega Power Services Bolt SC",
+    "address": "Srinagar - Kanyakumari Hwy, Barian, Jammu, 180012",
+    "latitude": 32.669613,
+    "longitude": 74.879924,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 11.21
+  },
+  {
+    "id": 10,
+    "name": "Active E Bike Bolt SC",
+    "address": "Vagapara main road Opp : saty narayan apartment Morbi :, Sardar Nagar, Morbi, Gujarat 363641, India",
+    "latitude": 22.813812,
+    "longitude": 70.834755,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 10.99
+  },
+  {
+    "id": 11,
+    "name": "Sri Sai Bolt SC",
+    "address": "In front Sai Baba Mandir, St Francis school rd, Caister town, Caisters town, Castairs Town, Bompas Town, Deoghar, Jharkhand 814112, India",
+    "latitude": 24.482159,
+    "longitude": 86.688699,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 13.01
+  },
+  {
+    "id": 12,
+    "name": "Shree Motors Bolt SC",
+    "address": "Ghatal Rd, Dabcha, Chandrakona Road, West Bengal 721253, India",
+    "latitude": 22.73353,
+    "longitude": 87.345298,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 7.15
+  },
+  {
+    "id": 13,
+    "name": "Green Bolt SC",
+    "address": "Sarraf Sadan, Birgunj 44300, Nepal",
+    "latitude": 27.013239,
+    "longitude": 84.875364,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 8.65
+  },
+  {
+    "id": 14,
+    "name": "eSource EV Wall Charger",
+    "address": "Alipurduar Debi nagar Durga bari Alipurduar 11 hat kali bari, Shanti Nagar, Sobhaganj, West Bengal 736121, India",
+    "latitude": 26.487228,
+    "longitude": 89.526831,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 12.87
+  },
+  {
+    "id": 15,
+    "name": "Govind Villa",
+    "address": "govind villa gaav dhawari",
+    "latitude": 23.92811,
+    "longitude": 73.828804,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 9.5
+  },
+  {
+    "id": 16,
+    "name": "IOCL Karari Fuels-Tata FC(25kw)",
+    "address": "Kishangarh chownk, Jalandhar - Pathankot Rd, Punjab 144301, India",
+    "latitude": 31.431412,
+    "longitude": 75.620296,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 17.5
+  },
+  {
+    "id": 17,
+    "name": "Bauwa Hotel",
+    "address": "Bauwa hotel , Bardibas",
+    "latitude": 26.980078,
+    "longitude": 85.918989,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 11.77
+  },
+  {
+    "id": 18,
+    "name": "TML Chandrani Enterprises-Tata FC(25kw)",
+    "address": "NH19, West Bengal 713339, India",
+    "latitude": 23.663899,
+    "longitude": 87.057772,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 24.81
+  },
+  {
+    "id": 19,
+    "name": "Hotel Yellow Leaves Wall Charger",
+    "address": "NH505, Chango Nichla, Himachal Pradesh 172112, India",
+    "latitude": 31.973807,
+    "longitude": 78.588208,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 8.04
+  },
+  {
+    "id": 20,
+    "name": "The Alpinist Cafe & Retreat Wall Charger",
+    "address": "Khasra no. 150, Main Market, Opp. Old Curcuit House, Kaza, Himachal Pradesh 172114, India",
+    "latitude": 32.22348,
+    "longitude": 78.071775,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 13.25
+  },
+  {
+    "id": 21,
+    "name": "Rajhans Hotel Wall Charger",
+    "address": "National Highway 3, near to Mp Rto Checkpost, Deola, Madhya Pradesh 451449, India",
+    "latitude": 21.845008,
+    "longitude": 75.196268,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 11.08
+  },
+  {
+    "id": 22,
+    "name": "Hotel Moti Mahal Slow Charger",
+    "address": "Parikarma Marg, Ganahera, Pushkar, Rajasthan 305022, India",
+    "latitude": 26.484025,
+    "longitude": 74.557464,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 9.82
+  },
+  {
+    "id": 23,
+    "name": "ChargeGrid Charging Station",
+    "address": "Gangotri Automobiles\tHP Petrol pump, Near Sagar Katni Bypass Road, Village Pipariya Nayak, Distt. Damoh",
+    "latitude": 23.816066,
+    "longitude": 79.412456,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 12.19
+  },
+  {
+    "id": 24,
+    "name": "Resort Garden Retreat Wall Charger",
+    "address": "Mandarmoni Beach Access, Mandarmani, West Bengal 721455, India",
+    "latitude": 21.663196,
+    "longitude": 87.701785,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 7.43
+  },
+  {
+    "id": 25,
+    "name": "Hotel Sunshine Wall Charger",
+    "address": "Berhampore - Jalangi Rd, Raninagar, Keshobnagar, Sibdanga Badarpur, West Bengal 742101, India",
+    "latitude": 24.099948,
+    "longitude": 88.277272,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 10.33
+  },
+  {
+    "id": 26,
+    "name": "TML Kraft Auto-Tata FC(25kw)",
+    "address": "Biada Road, Balidih, Bokaro Steel City, Jharkhand 827014, India",
+    "latitude": 23.664773,
+    "longitude": 86.073018,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 21.66
+  },
+  {
+    "id": 27,
+    "name": "Taj Riverside Resort TATA Motors 25kW DC Fast Charger",
+    "address": "B.P Highway, Purano Jhangajholi 45900, Nepal",
+    "latitude": 27.405275,
+    "longitude": 85.920282,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 19.95
+  },
+  {
+    "id": 28,
+    "name": "TML Rangeet Auto-Tata Power(25kw)",
+    "address": "No 31 NH Chokchoka, opposite Prova Automobile, Cooch Behar, West Bengal 736101, India",
+    "latitude": 26.323424,
+    "longitude": 89.484964,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 16.48
+  },
+  {
+    "id": 29,
+    "name": "TML SS Motogen-Tata FC(25kw)",
+    "address": "Delhi - Kolkata Hwy, Dhanbad, Jharkhand 826004, India",
+    "latitude": 23.848703,
+    "longitude": 86.441481,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 23.07
+  },
+  {
+    "id": 30,
+    "name": "Alpine Nest Wall Charger",
+    "address": "1, Peo - Hospital Rd, Kothi, Reckong Peo, Himachal Pradesh 172107, India",
+    "latitude": 31.537097,
+    "longitude": 78.264576,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 8.12
+  },
+  {
+    "id": 31,
+    "name": "G S Petroleum",
+    "address": "4MCC+25 Mohad Paplai, Madhya Pradesh, India",
+    "latitude": 23.1200293574,
+    "longitude": 78.670421876,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 15.22
+  },
+  {
+    "id": 32,
+    "name": "HPCL Vishwanath Fuels Chargegrid Type-2",
+    "address": "SH 2, Wadraf Nagar, Chhattisgarh 497225, India",
+    "latitude": 23.760819,
+    "longitude": 83.198205,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 11.45
+  },
+  {
+    "id": 33,
+    "name": "Hotel Gargee Grand Wall Charger",
+    "address": "Jasoiya growth centre, Jasoiya Mor Bus Stop NH2, Bihar 824101, India",
+    "latitude": 24.769965,
+    "longitude": 84.350836,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 13.99
+  },
+  {
+    "id": 34,
+    "name": "Ranathambhaur Mahal Hotel",
+    "address": "414, Subhash Nagar, Saptar, Sawai Madhopur, Rajasthan 322022, India",
+    "latitude": 26.018715,
+    "longitude": 76.368949,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 9.17
+  },
+  {
+    "id": 35,
+    "name": "TML SP Cars Himatnagar Wall Charger",
+    "address": "NH 48, Piplodi, Gujarat 383120, India",
+    "latitude": 23.574771,
+    "longitude": 72.957145,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 7.78
+  },
+  {
+    "id": 36,
+    "name": "Bharti EV Solutions",
+    "address": "Datt Township, Tilahri, Madla Road, Jabalpur, Madhya Pradesh 482002, India",
+    "latitude": 23.1142,
+    "longitude": 79.972514,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 12.63
+  },
+  {
+    "id": 37,
+    "name": "The Wild Camp Homestay",
+    "address": "Chiraidongri - Kanha Rd, Khatia, Madhya Pradesh 481111, India",
+    "latitude": 22.3147,
+    "longitude": 80.515601,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 10.05
+  },
+  {
+    "id": 38,
+    "name": "JnP Infratech Avadh Food Mall",
+    "address": "4Q4G+3X Hanjiyasar, Gujarat, India",
+    "latitude": 23.105249,
+    "longitude": 70.777427,
+    "is_fast_charger": true,
+    "power_kw": 30,
+    "cost_per_kwh": 20.31
+  },
+  {
+    "id": 39,
+    "name": "Travelers House Wall Charger",
+    "address": "Karzu Road, Leh, 194101",
+    "latitude": 34.168682,
+    "longitude": 77.582627,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 8.42
+  },
+  {
+    "id": 40,
+    "name": "Nakoda EV Charging Station",
+    "address": "Q5Q2+6X9, Nakoda, Rajasthan 344024, India",
+    "latitude": 25.787505,
+    "longitude": 72.152377,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 13.56
+  },
+  {
+    "id": 41,
+    "name": "Club Mahindra Kumbalgarh",
+    "address": "4HFP+VRX, Qila Kumbhalgarh, Rajasthan 313325, India",
+    "latitude": 25.126663,
+    "longitude": 73.587593,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 11.98
+  },
+  {
+    "id": 42,
+    "name": "The Lodge Hotel By Cyber Tatva",
+    "address": "Dharamkot Studio Rd, Dharamkot, Dharamshala, Himachal Pradesh 176216, India",
+    "latitude": 32.245707,
+    "longitude": 76.326785,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 9.03
+  },
+  {
+    "id": 43,
+    "name": "Komal Hotel MG",
+    "address": "E W, पूर्व पश्चिम राजमार्ग, मिथिला 45600, Nepal",
+    "latitude": 26.929253,
+    "longitude": 85.956543,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 19.34
+  },
+  {
+    "id": 44,
+    "name": "Itahari -12 Khanar , Biratnagar Line",
+    "address": "Koshi Rajmarg 12, Itahari 56705, Nepal",
+    "latitude": 26.627486,
+    "longitude": 87.273808,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 7.21
+  },
+  {
+    "id": 45,
+    "name": "Coming Soon Sirmour Retreat Statiq Wall Charger",
+    "address": "Jamta Sirmour Retreat District Sirmour Nahan, Renuka Road, Jamta, Himachal Pradesh 173001, India",
+    "latitude": 30.597088,
+    "longitude": 77.320258,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 10.66
+  },
+  {
+    "id": 46,
+    "name": "TML Shankar Motors-Tata FC(25kw)",
+    "address": "722V+RX Bhagalpur, Bihar, India",
+    "latitude": 25.252017,
+    "longitude": 87.04493,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 22.88
+  },
+  {
+    "id": 47,
+    "name": "Padma Lodge Jispa",
+    "address": "Jispa Lahaul Himachal Pradesh 175132",
+    "latitude": 32.638792,
+    "longitude": 77.183028,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 13.79
+  },
+  {
+    "id": 48,
+    "name": "Yash Tata Motors-Tata FC(25kw)",
+    "address": "RJHH+79H, Chittorgarh, Rajasthan 312001, India",
+    "latitude": 24.827762,
+    "longitude": 74.627731,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 18.14
+  },
+  {
+    "id": 49,
+    "name": "Agra",
+    "address": "52G5+M6G, Sewala Jat, Panchkuian, Rakabganj, Agra, Uttar Pradesh 282001, India",
+    "latitude": 27.17667,
+    "longitude": 78.008074,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 24.03
+  },
+  {
+    "id": 50,
+    "name": "Soni E Mobility Bolt Wall Charger",
+    "address": "1728, Railway Colony, Churu, Rajasthan 331001, India",
+    "latitude": 28.294434,
+    "longitude": 74.960944,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 8.28
+  },
+  {
+    "id": 51,
+    "name": "Akas Computer Bolt Wall Charger",
+    "address": "152/A Chak Madho Singh Lane, Swami Vivekanand Marg, Mohatsim Ganj, Prayagraj, Uttar Pradesh 211003, India",
+    "latitude": 25.440584,
+    "longitude": 81.839973,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 12.33
+  },
+  {
+    "id": 52,
+    "name": "Ranipur Bolt Wall Charger",
+    "address": "7336+VVX, Ranipur, Uttar Pradesh 284205, India",
+    "latitude": 25.254691,
+    "longitude": 79.062348,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 7.95
+  },
+  {
+    "id": 53,
+    "name": "Saheb Bolt Wall Charger",
+    "address": "558Q+RMF, Pichhore, Madhya Pradesh 473995, India",
+    "latitude": 25.166397,
+    "longitude": 78.188695,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 10.49
+  },
+  {
+    "id": 54,
+    "name": "Bharat Sainik Charging Point",
+    "address": "C/o. Amardeep pub sr sec school, Bharat sainik sansthan, near central bus stand, ---, स्थानीय रास्ता, Bhadra, Rajasthan 335501, India",
+    "latitude": 29.104569,
+    "longitude": 75.17362,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 9.68
+  },
+  {
+    "id": 55,
+    "name": "BYD 40 kw",
+    "address": "MC9J+27 Belbari, Nepal",
+    "latitude": 26.667586,
+    "longitude": 87.430666,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 17.76
+  },
+  {
+    "id": 56,
+    "name": "Shubham Pipargaon Bolt Wall Charger",
+    "address": "8G88+56 Alua, Uttar Pradesh, India",
+    "latitude": 25.315386,
+    "longitude": 82.515578,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 11.51
+  },
+  {
+    "id": 57,
+    "name": "Pankaj Filling Station Bolt Wall Charger",
+    "address": "5XW8+9V, Lar, Uttar Pradesh 274508, India",
+    "latitude": 26.19604,
+    "longitude": 83.967,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 13.37
+  },
+  {
+    "id": 58,
+    "name": "Aarya Enterprises Bolt Wall Charger",
+    "address": "Spectrum coachin center N h85, Mukeri Tola, Bihar 841440, India",
+    "latitude": 26.445,
+    "longitude": 84.412411,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 8.79
+  },
+  {
+    "id": 59,
+    "name": "Hotel Kesar, Viramgam",
+    "address": "NH947, Gujarat 382150, India",
+    "latitude": 23.090868,
+    "longitude": 72.030283,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 12.07
+  },
+  {
+    "id": 60,
+    "name": "Siddhartha Resort Chisapani - Hyundai",
+    "address": "J7VJ+2H7, Chisapani 21800, Nepal",
+    "latitude": 28.642679,
+    "longitude": 81.282442,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 7.32
+  },
+  {
+    "id": 61,
+    "name": "Hotel Devotee - Hyundai",
+    "address": "PH4P+XFP, Dhangadhi 10900, Nepal",
+    "latitude": 28.707735,
+    "longitude": 80.5869,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 10.84
+  },
+  {
+    "id": 62,
+    "name": "PRS Highschool Bhatiya Bolt Wall Charger",
+    "address": "37WC+5C3, Bhatiya, Gujarat 361315, India",
+    "latitude": 22.095263,
+    "longitude": 69.270807,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 9.46
+  },
+  {
+    "id": 63,
+    "name": "Sipradi Trading TATA Charging",
+    "address": "QPMQ+W7F, Jomsom 33100, Nepal",
+    "latitude": 28.785144,
+    "longitude": 83.737468,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 13.12
+  },
+  {
+    "id": 64,
+    "name": "Balmeek Ajigarha Bolt Wall Charger",
+    "address": "H86G+7MX, Arun Nagar, Ajigarha, Madhya Pradesh 486003, India",
+    "latitude": 24.561143,
+    "longitude": 81.325931,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 8.53
+  },
+  {
+    "id": 65,
+    "name": "Magenta ChargeGrid Charging Station",
+    "address": "Inside HPCL Gourav Petroleum, Near Gram Karaniya, Post Timsiya, The Jhirniya Dist- Khargone, Indore",
+    "latitude": 21.719004,
+    "longitude": 75.896594,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 11.66
+  },
+  {
+    "id": 66,
+    "name": "ChargeGrid Charging Station",
+    "address": "Maheba Fuel, HP Fuel stations, Village Maheba, Tehsil Gunnor, District- Panna",
+    "latitude": 24.405573,
+    "longitude": 80.134935,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 7.08
+  },
+  {
+    "id": 67,
+    "name": "ChargeGrid Charging Station",
+    "address": "Inside Raj Laxmi Filling Station\tHP petrol pump, Near Village Mudiya, Tehsil Banda, District- Sagar",
+    "latitude": 24.03982,
+    "longitude": 78.988333,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 10.23
+  },
+  {
+    "id": 68,
+    "name": "ChargeGrid Charging Station",
+    "address": "Shri Mahaveer Fuel HP Petrol pump, Village Tuiapani, Tehsil Nainpur, District- Mandla",
+    "latitude": 22.52031,
+    "longitude": 80.053891,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 9.94
+  },
+  {
+    "id": 69,
+    "name": "ChargeGrid Charging Station",
+    "address": "inside Ganga HP Petrol Pump, Near Village Ghughari, Tehsil Mandla, District- Mandla",
+    "latitude": 22.674503,
+    "longitude": 80.70852,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 12.75
+  },
+  {
+    "id": 70,
+    "name": "ChargeGrid Charging Station",
+    "address": "Dhumeshwar Filling Station HP Petrol Pump, Sakhini Kariyawati Road Village-Sakhini,Tehsil-Bhitarwar Gwalior Sakhini, Madhya Pradesh",
+    "latitude": 25.775245,
+    "longitude": 78.183831,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 8.39
+  },
+  {
+    "id": 71,
+    "name": "ChargeGrid Charging Station",
+    "address": "Radha Chaturvedi Fuels HP Petrol Pump, Kila Gate Road Kasba Bhind, Bhind Kasba Bhind, Madhya Pradesh",
+    "latitude": 26.557659,
+    "longitude": 78.794076,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 11.37
+  },
+  {
+    "id": 72,
+    "name": "ChargeGrid Charging Station",
+    "address": "Monika Meena Filling Station, Near HP Petrol Pump, Plot No. 398/2 Village-Premsar Sheopur Khatoli Road Sheopur Premsar, Madhya Pradesh",
+    "latitude": 25.669823,
+    "longitude": 76.570848,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 7.64
+  },
+  {
+    "id": 73,
+    "name": "ChargeGrid Charging Station",
+    "address": "MSHSD Dhamande HP petrol pump, Near Village Banapura Tehsil Seoni Malwa Hoshangabad, Banapura, Madhya pradesh",
+    "latitude": 22.46072,
+    "longitude": 77.458011,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 10.71
+  },
+  {
+    "id": 74,
+    "name": "ChargeGrid Charging Station",
+    "address": "MSHSD Chainpur filling station, Near Village- Chainpur Teshil- Badi Vidisha, Madhya Pradesh",
+    "latitude": 23.050513,
+    "longitude": 78.159721,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 9.77
+  },
+  {
+    "id": 75,
+    "name": "ChargeGrid Charging Station",
+    "address": "MSHSD Giriraj Fuels, Near Village Shiwni campel road Dist.Indore",
+    "latitude": 26.527908,
+    "longitude": 78.045847,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 13.62
+  },
+  {
+    "id": 76,
+    "name": "ChargeGrid Charging Station",
+    "address": "Kailash Filing Station\tVillage Nawalpur, Tehsil Sohagpur, District Shahdol",
+    "latitude": 23.294504,
+    "longitude": 81.452959,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 8.88
+  },
+  {
+    "id": 77,
+    "name": "ChargeGrid Charging Station",
+    "address": "Mshsd Hp Service Center\tHP PETROL PUMP, NH46 (SHIVPURI-GUNA) VILLAGE-TAKNERA, MIANA GUNA MIANA MP",
+    "latitude": 24.870152,
+    "longitude": 77.478063,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 11.83
+  },
+  {
+    "id": 78,
+    "name": "ChargeGrid Charging Station",
+    "address": "The SGTC Fuels\tVillage Pati, Tehsil Murwara, District Katni",
+    "latitude": 23.687248,
+    "longitude": 80.645911,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 7.19
+  },
+  {
+    "id": 79,
+    "name": "ChargeGrid Charging Station",
+    "address": "Kesharwani Filling Station\tVillage Silwar, Tehsil Majhauli, District Sidhi",
+    "latitude": 24.163113,
+    "longitude": 81.752217,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 10.41
+  },
+  {
+    "id": 80,
+    "name": "ChargeGrid Charging Station",
+    "address": "Jai Maa Dhanauja Filling Station\tVillage Godbahra, Tehsil Singrauli, District Singrauli",
+    "latitude": 24.107021,
+    "longitude": 82.195687,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 9.54
+  },
+  {
+    "id": 81,
+    "name": "ChargeGrid Charging Station",
+    "address": "\"M/s. Kashish HP Center HPC Petrol Pump Zira to Talwani Bhai Road Village: - Lehra Rohi District Ferozepur",
+    "latitude": 30.926903,
+    "longitude": 74.955041,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 12.96
+  },
+  {
+    "id": 82,
+    "name": "ChargeGrid Charging Station",
+    "address": "\"M/s. Bidani Sons HPC Petrol Pump Abohar - Fazilka Road, Fazilka, District Fazilka",
+    "latitude": 30.38667,
+    "longitude": 74.03766,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 8.71
+  },
+  {
+    "id": 83,
+    "name": "ChargeGrid Charging Station",
+    "address": "\"M/s. Prince Filling Station HPC Petrol Pump Gajniwala - Mamdot Road Village: - Mattar Hithar District Ferozepur",
+    "latitude": 30.818137,
+    "longitude": 74.355885,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 11.75
+  },
+  {
+    "id": 84,
+    "name": "ChargeGrid Charging Station",
+    "address": "Mann Petroleum\tVillage Songudda, Tehsil Baiher, District Balaghat",
+    "latitude": 21.802298,
+    "longitude": 80.577538,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 7.86
+  },
+  {
+    "id": 85,
+    "name": "ChargeGrid Charging Station",
+    "address": "MSHSD RAMKRISHNA FUELS, HPC PETROL PUMP AT VILLAGE SUKHAPALI TEHSIL DABHRA ON HASAUD DABHRA ROAD",
+    "latitude": 21.783874,
+    "longitude": 83.022157,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 10.6
+  },
+  {
+    "id": 86,
+    "name": "ChargeGrid Charging Station",
+    "address": "Sangam filling station\tJN, DIST, Khanabal, Anantnag, Jammu and Kashmir",
+    "latitude": 33.826209,
+    "longitude": 75.068518,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 9.29
+  },
+  {
+    "id": 87,
+    "name": "ChargeGrid Charging Station",
+    "address": "MSHSD BAKSHIWALA HP FILLING STATION, VILLAGE - BAKSHIWALA, PATIALA-BHADSON ROAD, DISTRICT - PATIALA , PIN",
+    "latitude": 30.398377,
+    "longitude": 76.312607,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 13.48
+  },
+  {
+    "id": 88,
+    "name": "TML KD motors -Tata Power(30kw)",
+    "address": "VVG3+M4F, Gulam Khera, Shahjahanpur Uttar Pradesh 242307, India",
+    "latitude": 27.876339,
+    "longitude": 79.852439,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 20.99
+  },
+  {
+    "id": 89,
+    "name": "Midway Treat Hotel Restaurant Resort- ChargeZone FC (60kW)",
+    "address": "Midway Treat Hotel Restaurant & Resort,Dattigaon, Madhya Pradesh 454116",
+    "latitude": 22.724217,
+    "longitude": 74.860541,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 16.05
+  },
+  {
+    "id": 90,
+    "name": "TML Sunil Automotive-Tata FC(30kw)",
+    "address": "Imlikheda, Chhindwara NH-19, Nagpur Rd, near Hanuman Mandir, gram, Sarra, Chhindwara, Madhya Pradesh 480001",
+    "latitude": 22.012896,
+    "longitude": 78.930476,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 24.37
+  },
+  {
+    "id": 91,
+    "name": "TML Anand Motoren-Tata Power(30kw)",
+    "address": "NH 86, Makronia, Chhatarpur Rd, near Deepali Hotel, Sagar, Madhya Pradesh 470004",
+    "latitude": 23.871506,
+    "longitude": 78.807513,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 15.68
+  },
+  {
+    "id": 92,
+    "name": "Golden Park Hotel & Resort",
+    "address": "Golden Park Hotel, Malda, NH34",
+    "latitude": 25.047419,
+    "longitude": 88.15477,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 22.54
+  },
+  {
+    "id": 93,
+    "name": "Shree Jee Food Square-Statiq(60kw)",
+    "address": "48WF+QP5, Bijolia, Rajasthan 311602, India",
+    "latitude": 25.147463,
+    "longitude": 75.324276,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 18.41
+  },
+  {
+    "id": 94,
+    "name": "Hotel Celebration Van Vilas-Tata FC(30kw)",
+    "address": "Kanha Toger Reserve, Khatia Gate, near Chiraidongri-Kanhav Road, Moccha Village",
+    "latitude": 22.312068,
+    "longitude": 80.481359,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 21.23
+  },
+  {
+    "id": 95,
+    "name": "TML Cargo Motors",
+    "address": "344V+6J4, Sector-10B, Gandhidham, Gujarat 370203, India",
+    "latitude": 23.056206,
+    "longitude": 70.143595,
+    "is_fast_charger": true,
+    "power_kw": 30,
+    "cost_per_kwh": 17.06
+  },
+  {
+    "id": 96,
+    "name": "Patna",
+    "address": "Patna junction ",
+    "latitude": 25.603917,
+    "longitude": 85.136025,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 23.85
+  },
+  {
+    "id": 97,
+    "name": "ccs2",
+    "address": "FV3P+J4 Thatti Walana, Pakistan",
+    "latitude": 32.454123,
+    "longitude": 72.885312,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 19.1
+  },
+  {
+    "id": 98,
+    "name": "test",
+    "address": "2CP5+GW Sheikh Dheri, Pakistan",
+    "latitude": 34.036337,
+    "longitude": 72.409824,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 8.08
+  },
+  {
+    "id": 99,
+    "name": "Indian Oil Pump (Shivmastu)",
+    "address": "Near Shivmastu Jain Mandir, Shirva Road",
+    "latitude": 22.8546436863,
+    "longitude": 69.3049630523,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 11.29
+  },
+  {
+    "id": 100,
+    "name": "NEA Bharatpur Central Buspark (DC/AC ; CCS2 And GBT)",
+    "address": "near by, Paras buspark Garage, भरतपुर 44207, Nepal",
+    "latitude": 27.6672058898,
+    "longitude": 84.439047128,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 18.92
+  },
+  {
+    "id": 101,
+    "name": "Anand Motoren Tata Motors",
+    "address": "VJP4+VQ7, Chhatrasal Nagar Colony, Chandrapura, Madhya Pradesh 471001, India",
+    "latitude": 24.8869948972,
+    "longitude": 79.6071008965,
+    "is_fast_charger": true,
+    "power_kw": 30,
+    "cost_per_kwh": 15.89
+  },
+  {
+    "id": 102,
+    "name": "APF Kalika Fuel Station",
+    "address": "6X9G+GRQ, Baglung Highway, Pokhara 33700, Nepal",
+    "latitude": 28.2187869958,
+    "longitude": 83.9775616676,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 22.06
+  },
+  {
+    "id": 103,
+    "name": "Pragati Nagar",
+    "address": "8GWG+5M6, Pragati Nagar, Dipka, Chhattisgarh 495452, India",
+    "latitude": 22.3453933772,
+    "longitude": 82.5266176835,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 12.55
+  },
+  {
+    "id": 104,
+    "name": "IOCL Pump Badrukhan",
+    "address": "7Q4Q+CHJ, NH 7, Badrukhan, Punjab 148001, India",
+    "latitude": 30.2570032259,
+    "longitude": 75.7883336395,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 20.67
+  },
+  {
+    "id": 105,
+    "name": "ZEVpoint Charging Station - Fortune Park Dalhousie",
+    "address": "Fortune Park Dalhousie, Near Gandhi Chowk, Subhash Bowli Road",
+    "latitude": 32.5357894,
+    "longitude": 76.0005701,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 9.11
+  },
+  {
+    "id": 106,
+    "name": "TML Daksh motors",
+    "address": "NH.89 BIKANER ROAD, RJ SH 19, near NEW GOVT HOSPITAL, Rajput Colony, Nagaur, Rajasthan 341001, India",
+    "latitude": 27.217882392,
+    "longitude": 73.7086830893,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 18.01
+  },
+  {
+    "id": 107,
+    "name": "Ghagwal Company",
+    "address": "G658+WRF, NH 44, Ghagwal, 184141",
+    "latitude": 32.5097631904,
+    "longitude": 75.2170023491,
+    "is_fast_charger": true,
+    "power_kw": 30,
+    "cost_per_kwh": 16.29
+  },
+  {
+    "id": 108,
+    "name": "Khotangbazae",
+    "address": "2RMV+QW5, Khotang Bazar 56200, Nepal",
+    "latitude": 27.0344681634,
+    "longitude": 86.844926253,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 13.91
+  },
+  {
+    "id": 109,
+    "name": "Near Mohan Dairy Awas Vikas Shikohabad",
+    "address": "4H5W+P9J, Aavas Vikaas Colony, Shikohabad, Uttar Pradesh 283135, India",
+    "latitude": 27.1089136159,
+    "longitude": 78.5958118737,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 7.49
+  },
+  {
+    "id": 110,
+    "name": "Pachua",
+    "address": "2H7H+PGH, Pachua, Bihar 841206, India",
+    "latitude": 26.0150067591,
+    "longitude": 84.578678906,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 10.92
+  },
+  {
+    "id": 111,
+    "name": "Slow Charging at Home",
+    "address": "Unnamed Road, Usarh, Chhattisgarh 495118, India",
+    "latitude": 23.0674481674,
+    "longitude": 82.103538774,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 9.38
+  },
+  {
+    "id": 112,
+    "name": "Bharat Petroleum Patiram Shivhare",
+    "address": "BHIND GWALIOR ROAD ON RHS, Bhind, Madhya Pradesh 477001, India",
+    "latitude": 26.545633,
+    "longitude": 78.747492,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 21.5
+  },
+  {
+    "id": 113,
+    "name": "BPCL Om Sai Ram Petroleum",
+    "address": "Mandla - Jabalpur Rd, Phul Sagar, Madhya Pradesh 481661, India",
+    "latitude": 22.708251567,
+    "longitude": 80.3416315466,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 19.58
+  },
+  {
+    "id": 114,
+    "name": "The Grand Arawali - Xobolt(60kW)",
+    "address": "Prem Sagar Falna Road, Near Muktidham, Sadri, Pali Dist. Rajasthan-306702",
+    "latitude": 25.1887169099,
+    "longitude": 73.4403398517,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 15.11
+  },
+  {
+    "id": 115,
+    "name": "Raghuvanshi Petroleum ChargeGrid 7.4kW",
+    "address": "967X+824, GJ SH 42, Gujarat 370615, India",
+    "latitude": 23.363689289,
+    "longitude": 69.246985428,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 13.04
+  },
+  {
+    "id": 116,
+    "name": "Srirampur COCO-BPCL(30kw)",
+    "address": "NH 27, Srirampur, Assam 783361, India",
+    "latitude": 26.4444959423,
+    "longitude": 89.9119460955,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 23.31
+  },
+  {
+    "id": 117,
+    "name": "BPCL PRATAP TRAVELS",
+    "address": "P56F+HJV, Rani Baag, Panna, Madhya Pradesh 488001, India",
+    "latitude": 24.7115320427,
+    "longitude": 80.1741034538,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 17.38
+  },
+  {
+    "id": 118,
+    "name": "Hotel Jay Chittor & Restaurant",
+    "address": "QC32+77M, Rajasthan 327023, India",
+    "latitude": 23.7532774432,
+    "longitude": 74.4008711784,
+    "is_fast_charger": true,
+    "power_kw": 29,
+    "cost_per_kwh": 20.19
+  },
+  {
+    "id": 119,
+    "name": "BPCL LALITPUR",
+    "address": "JCVW+P9G, AH43, Masora Khurd, Uttar Pradesh 284403, India",
+    "latitude": 24.6447710576,
+    "longitude": 78.4470728069,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 22.77
+  },
+  {
+    "id": 120,
+    "name": "Guru Kripa Filling Station",
+    "address": "VPXH+MMP, Lilala, Rajasthan 344034, India",
+    "latitude": 25.8992547555,
+    "longitude": 71.7332630977,
+    "is_fast_charger": true,
+    "power_kw": 29,
+    "cost_per_kwh": 19.86
+  },
+  {
+    "id": 121,
+    "name": "BP Pali Bharat Petroleum COCO Pump",
+    "address": "NH62, Pali, Rajasthan 306401, India",
+    "latitude": 25.7373567722,
+    "longitude": 73.3134033903,
+    "is_fast_charger": true,
+    "power_kw": 29,
+    "cost_per_kwh": 16.83
+  },
+  {
+    "id": 122,
+    "name": "BPCL BAKLIWAL FILLING STATION",
+    "address": "Kanoon Road, Khategaon, Madhya Pradesh 455336, India",
+    "latitude": 22.5974399282,
+    "longitude": 76.9030623883,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 24.64
+  },
+  {
+    "id": 123,
+    "name": "Jahaj BPCL",
+    "address": "43RV+RGR, Bhokar, Madhya Pradesh 451111, India",
+    "latitude": 22.1420539507,
+    "longitude": 76.0937396809,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 15.47
+  },
+  {
+    "id": 124,
+    "name": "Jambh Shakti Filling Station",
+    "address": "NH 11, Rajasthan 342301, India",
+    "latitude": 27.1934488467,
+    "longitude": 72.3768155649,
+    "is_fast_charger": true,
+    "power_kw": 29,
+    "cost_per_kwh": 20.55
+  },
+  {
+    "id": 125,
+    "name": "HPCL eCharge DC",
+    "address": "Bathinda Road , Oppo. HP PUMP, XPCF+P2G, Doomwali, Punjab 125104, India",
+    "latitude": 29.971469307,
+    "longitude": 74.722483829,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 17.27
+  },
+  {
+    "id": 126,
+    "name": "Hotel sangam Madkote",
+    "address": "375V+WMC, Madkote, Uttarakhand 262554, India",
+    "latitude": 30.0598013056,
+    "longitude": 80.2941487357,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 9.22
+  },
+  {
+    "id": 127,
+    "name": "Faction Automobiles Pvt. Ltd. E-Fill Electric (7kw)",
+    "address": "Plot No.4, Opp Kanishka Farm, Near Rama Vihar Bus stand Main Kanjhawala Raod, Delhi -110081",
+    "latitude": 28.728238,
+    "longitude": 77.046607,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 19.46
+  },
+  {
+    "id": 128,
+    "name": "Shree Mahadev AutoDiesel - BPCL 29kW",
+    "address": "M9XQ+JRW, Barmer Gadan, Rajasthan 344001, India",
+    "latitude": 25.6999182652,
+    "longitude": 71.3901495561,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 23.7
+  },
+  {
+    "id": 129,
+    "name": "BPCL KAILASH TRADING COMPANY",
+    "address": "Jashpur nagar , Gamhriya ",
+    "latitude": 22.8723162784,
+    "longitude": 84.1559143751,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 18.59
+  },
+  {
+    "id": 130,
+    "name": "Maya Devi Kisan Sewa Kendra/Petrol Pump IOCL",
+    "address": "Khasra No 630 Nera, Barauli, Uttar Pradesh 209727, India",
+    "latitude": 26.9627342224,
+    "longitude": 79.921257019,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 11.59
+  },
+  {
+    "id": 131,
+    "name": "NEA CHARGING STATION GB/T Birtamod Buspark",
+    "address": "Birtamod Buspark, Birtamod, Jhapa ",
+    "latitude": 26.6520975677,
+    "longitude": 88.0053646487,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 8.19
+  },
+  {
+    "id": 132,
+    "name": "Anand Motoren Tikamgarh",
+    "address": "QV49+PQM, Narguda Khas, Madhya Pradesh 472001, India",
+    "latitude": 24.7568311458,
+    "longitude": 78.8694340736,
+    "is_fast_charger": true,
+    "power_kw": 30,
+    "cost_per_kwh": 21.82
+  },
+  {
+    "id": 133,
+    "name": "AC Petoleum Bidhuna",
+    "address": "Bewar - Etawah Road, MDR 134W, Khan Jahanpur Chirkuan, Uttar Pradesh 206243, India",
+    "latitude": 26.8031841548,
+    "longitude": 79.49463889,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 16.67
+  },
+  {
+    "id": 134,
+    "name": "Bharat Petroleum",
+    "address": "BPCL Dhampur UP",
+    "latitude": 29.3115950396,
+    "longitude": 78.5243541375,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 17.96
+  },
+  {
+    "id": 135,
+    "name": "electric vehicle charging station",
+    "address": "R&I Electrical Appliances, No. 81-F St 6, I-10/3 I 10/3 I-10, Islamabad, Islamabad Capital Territory, Pakistan",
+    "latitude": 33.6544217026,
+    "longitude": 73.0362429837,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 20.87
+  },
+  {
+    "id": 136,
+    "name": "Pangat Restaurant- ChargePort",
+    "address": "Pangat Restaurant Near Reliance Petrol Pump Nakhatrana - Mata na Madh, Highway, Nakhatrana, Gujarat 370615, India",
+    "latitude": 23.3734863564,
+    "longitude": 69.2195011675,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 24.93
+  },
+  {
+    "id": 137,
+    "name": "BPCL",
+    "address": "Bundelkhand Expy, Uttar Pradesh, India",
+    "latitude": 25.5403093727,
+    "longitude": 80.2130886912,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 19.22
+  },
+  {
+    "id": 138,
+    "name": "BPCL SHIVPURI",
+    "address": "7J89+QR5, Kharai Gaon, Ramnagar, Madhya Pradesh 473774, India",
+    "latitude": 25.2666627,
+    "longitude": 77.6196775585,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 16.36
+  },
+  {
+    "id": 139,
+    "name": "Asian Diet, Sector 8, Jio-bp Pulse",
+    "address": "Sector 8, Gurgaon",
+    "latitude": 28.4231687095,
+    "longitude": 76.9916718453,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 18.28
+  },
+  {
+    "id": 140,
+    "name": "Baba khushdil Filling station",
+    "address": "Fish Market, Fazilka Malout Rd, Guru Nanak Colony, Fazilka, Punjab 152123, India",
+    "latitude": 30.4081677972,
+    "longitude": 74.0397886331,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 10.16
+  },
+  {
+    "id": 141,
+    "name": "Naina Resort Near Bahadurpur TATA EV Charging Station",
+    "address": "7G8C+766, Bahadur Pur, Bahadurpur Da Jayas, Uttar Pradesh 229305, India",
+    "latitude": 26.2662041294,
+    "longitude": 81.5180651844,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 23.55
+  },
+  {
+    "id": 142,
+    "name": "Hp petrol pump kanhasree",
+    "address": "8785+2GX, NH47, Baharagaon, Madhya Pradesh 461228, India",
+    "latitude": 22.3151758214,
+    "longitude": 77.2588911315,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 21.08
+  },
+  {
+    "id": 143,
+    "name": "BPCL JAI BADEBABA FUELS",
+    "address": "VH29+47Q, MP SH 14, Bandakpur, Gunji, Madhya Pradesh 470771, India",
+    "latitude": 23.8506424617,
+    "longitude": 79.568034187,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 15.75
+  },
+  {
+    "id": 144,
+    "name": "BPCL KANHA FUELS",
+    "address": "RO AT SITAPUR, NH 43 496001",
+    "latitude": 22.7947429,
+    "longitude": 83.4868152,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 17.59
+  },
+  {
+    "id": 145,
+    "name": "Arora HPCL",
+    "address": "WW3V+QC7, Sekhwan, Punjab 142050, India",
+    "latitude": 30.9035034431,
+    "longitude": 74.9441837892,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 20.04
+  },
+  {
+    "id": 146,
+    "name": "Shree Badrish Hotel",
+    "address": "QF2W+7V8 Badrinath Helipad, National Highway 58, Badrinath, Uttarakhand 246422, India",
+    "latitude": 30.7493328479,
+    "longitude": 79.497968182,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 12.82
+  },
+  {
+    "id": 147,
+    "name": "Tata Motors Cars Showroom - Balram Motors, Dandiapalli",
+    "address": "6QGW+JJF, Dayanand Nagar, Dandiapali, Rourkela, Odisha 770031, India",
+    "latitude": 22.2267564825,
+    "longitude": 84.7961835936,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 22.41
+  },
+  {
+    "id": 148,
+    "name": "A2, Commercial Complex Opp Jwala Heri Market",
+    "address": "10, Friends Tower, Commercial Complex, A 2B Block, Paschim Vihar, Delhi, 110063, India",
+    "latitude": 28.6691764202,
+    "longitude": 77.100491412,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 18.66
+  },
+  {
+    "id": 149,
+    "name": "Dholavira Tourism Resort",
+    "address": "V6J6+W9, Dholavira, Gujarat 370165, India",
+    "latitude": 23.8822101116,
+    "longitude": 70.2113267407,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 9.06
+  },
+  {
+    "id": 150,
+    "name": "Hotel Moti Place",
+    "address": "443V+29F, Nohar - Hisar Rd, 5 Bhd, Rajasthan 335501, India",
+    "latitude": 29.1027843161,
+    "longitude": 75.1440760866,
+    "is_fast_charger": true,
+    "power_kw": 30,
+    "cost_per_kwh": 21.36
+  },
+  {
+    "id": 151,
+    "name": "dev shree tata motors 25kw",
+    "address": "4WMP+FX4, Police Line, Gonda, Pathwalia, Uttar Pradesh 271001, India",
+    "latitude": 27.1337438182,
+    "longitude": 81.9379013851,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 16.59
+  },
+  {
+    "id": 152,
+    "name": "Sagar Raj Resort",
+    "address": "Telkalpara,, 89GM+XJ6, Purulia, West Bengal 723101, India",
+    "latitude": 23.3280731076,
+    "longitude": 86.3831464201,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 17.84
+  },
+  {
+    "id": 153,
+    "name": "Deoli Surya Mahal Tata Power",
+    "address": "Jaipur - Kota Rd, NARAYANI NAGAR, Deoli, Rajasthan 311201, India",
+    "latitude": 25.7786374307,
+    "longitude": 75.3995323554,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 20.73
+  },
+  {
+    "id": 154,
+    "name": "Jaora , mandsaur ,neemuch, bhilwara",
+    "address": "5QCP+22 Daulatpura, Rajasthan, India",
+    "latitude": 26.1700625,
+    "longitude": 76.7850625,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 24.28
+  },
+  {
+    "id": 155,
+    "name": "Shyama Sarovar Portico Orai",
+    "address": "XF66+98R, Maukhri, Orai, Uttar Pradesh 285001, India",
+    "latitude": 25.9615331,
+    "longitude": 79.4609337,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 19.39
+  },
+  {
+    "id": 156,
+    "name": "RR Automobiles",
+    "address": "3JGX+6GR, Vindhyanagar - Waidhan Rd, Waidhan, Madhya Pradesh 486886, India",
+    "latitude": 24.0754366192,
+    "longitude": 82.6488858461,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 16.92
+  },
+  {
+    "id": 157,
+    "name": "Public Filling Station HP petrol pump tandwa",
+    "address": "4MH5+QR, Tandwa, Uttar Pradesh 272194",
+    "latitude": 27.1292963345,
+    "longitude": 82.6596193761,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 8.48
+  },
+  {
+    "id": 158,
+    "name": "PSS Corporation",
+    "address": "52th Mile Stone N.H-1, Murthal, Sonipat, Haryana 131039, India",
+    "latitude": 29.0446085934,
+    "longitude": 77.0681232333,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 18.84
+  },
+  {
+    "id": 159,
+    "name": "Sentrum Mall TATA Power Charging Station",
+    "address": "Sentrum Mall Parking Lot, Shristinagar, Asansol 713304",
+    "latitude": 23.7027038747,
+    "longitude": 86.9488759711,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 21.96
+  },
+  {
+    "id": 160,
+    "name": "SHREE DURGA FILLING STATION",
+    "address": "HPJQ+WP, Ranisar, Rajasthan 334023, India",
+    "latitude": 28.5822618033,
+    "longitude": 72.738616392,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 11.16
+  },
+  {
+    "id": 161,
+    "name": "Subhash Chandra Yadav",
+    "address": "4P5C+CC7, Ram Nagar, Bihar 852138, India",
+    "latitude": 26.1092149027,
+    "longitude": 86.7206521332,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 7.03
+  },
+  {
+    "id": 162,
+    "name": "Earthtron EV - Community Center Sector 15 Market",
+    "address": "Sector 15 Main market, Sector 15, Faridabad, Haryana 121007, India",
+    "latitude": 28.3955463942,
+    "longitude": 77.322358042,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 17.15
+  },
+  {
+    "id": 163,
+    "name": "IOCL-SOBAN SERVICE STATION",
+    "address": "1, Jeori, Himachal Pradesh 172101",
+    "latitude": 31.5213081716,
+    "longitude": 77.7678432184,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 19.7
+  },
+  {
+    "id": 164,
+    "name": "Sangam Shree Auto Traders",
+    "address": "P89R+HGR, Bhatkekopul-Kalopul Rd, Kathmandu 44600, Nepal",
+    "latitude": 27.7190005172,
+    "longitude": 85.3412510455,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 23.18
+  },
+  {
+    "id": 165,
+    "name": "Ankleswar Railway Station GB-T",
+    "address": "FF8, Shakti Nagar Rd, Ankleshwar GIDC, Ankleshwar, Gujarat 393001, India",
+    "latitude": 21.6242705459,
+    "longitude": 73.0019674078,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 10.3
+  },
+  {
+    "id": 166,
+    "name": "BPCL Krishna Auto Fuel Tonk",
+    "address": "Village borkhendi khurd near Banas Nadi tonk 304001",
+    "latitude": 26.2118694295,
+    "longitude": 75.8461131155,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 18.51
+  },
+  {
+    "id": 167,
+    "name": "GO EC - Aahaar EV Super Charging Station",
+    "address": "NH 44, Deori, Chhir, Madhya Pradesh 470226",
+    "latitude": 23.355295865,
+    "longitude": 79.0326318535,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 21.43
+  },
+  {
+    "id": 168,
+    "name": "Hotel Shivay International",
+    "address": "CJ4R+6JC, Tharad, Gujarat 385565, India",
+    "latitude": 24.4056958572,
+    "longitude": 71.64117925,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 16.19
+  },
+  {
+    "id": 169,
+    "name": "Indian Oil",
+    "address": "NH130, Dadar, Chhattisgarh 495445, India",
+    "latitude": 22.5632768352,
+    "longitude": 82.5482165068,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 17.46
+  },
+  {
+    "id": 170,
+    "name": "Bittu library rawatsar",
+    "address": "Behind girls school Nyol complex, Government Girls School, Rawatsar, Rajasthan 335524, India",
+    "latitude": 29.2650293137,
+    "longitude": 74.4049481302,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 20.39
+  },
+  {
+    "id": 171,
+    "name": "Tata Power EV Charging Station Swapna Lodge",
+    "address": "G2CP+3WP, NH12, Ahiran, West Bengal 742223, India",
+    "latitude": 24.520210623,
+    "longitude": 88.0373146757,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 22.28
+  },
+  {
+    "id": 172,
+    "name": "Hotel Kings - Yatri Energy",
+    "address": "M28W+G8R, Lamosangu-Ramechhap Highway, Bhimeshwor Municipality 45500, Nepal",
+    "latitude": 27.6663164974,
+    "longitude": 86.0456835256,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 19.04
+  },
+  {
+    "id": 173,
+    "name": "Avdesh singh hotel",
+    "address": "Ayodhya highway",
+    "latitude": 26.8077447061,
+    "longitude": 82.2954942626,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 16.74
+  },
+  {
+    "id": 174,
+    "name": "7.2kw",
+    "address": "Jay tekri sarkar traders ",
+    "latitude": 25.0336604197,
+    "longitude": 78.1358932804,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 18.36
+  },
+  {
+    "id": 175,
+    "name": "Hpcl Sandila, Lucknow, Uttar Pradesh",
+    "address": "2MR5+J2H, Malihabad, Rahata, Uttar Pradesh 241204, India",
+    "latitude": 27.0678316236,
+    "longitude": 80.4918902367,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 21.16
+  },
+  {
+    "id": 176,
+    "name": "Jio BP Charger",
+    "address": "W3HV+MCV, N - South Corridor, Janor, Madhya Pradesh 487221, India",
+    "latitude": 22.9296316036,
+    "longitude": 79.0936459601,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 24.51
+  },
+  {
+    "id": 177,
+    "name": "indo American charger",
+    "address": "GFXM+PW8, Punjab 140401, India",
+    "latitude": 30.5498609296,
+    "longitude": 76.4849207427,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 19.63
+  },
+  {
+    "id": 178,
+    "name": "Parvati Nagar Colony, Pandeypur, Varanasi",
+    "address": "SA2/6, Sikraul, Varanasi, Uttar Pradesh 221002, India",
+    "latitude": 25.3580162701,
+    "longitude": 82.9877373576,
+    "is_fast_charger": false,
+    "power_kw": 0,
+    "cost_per_kwh": 8.61
+  },
+  {
+    "id": 179,
+    "name": "Dinbandhu Oil & Ev Charging Birgunj Murli-12",
+    "address": "2VFR+CPX, Birgunj 44400, Nepal",
+    "latitude": 27.0235767736,
+    "longitude": 84.8917912692,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 15.03
+  },
+  {
+    "id": 180,
+    "name": "Hotel Ravisha Continental",
+    "address": "57A, Purushottam Das Tandon Marg, Canton, Civil Lines, Prayagraj, Uttar Pradesh 211001",
+    "latitude": 25.4526377806,
+    "longitude": 81.8237479338,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 23.44
+  },
+  {
+    "id": 181,
+    "name": "Radisson Jaipur City Centre",
+    "address": "Radisson Jaipur City Center, Mirza Ismail Rd, Gopalbari, Jaipur, Rajasthan 302001, India",
+    "latitude": 26.9198350194,
+    "longitude": 75.794759877,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 20.27
+  },
+  {
+    "id": 182,
+    "name": "Tata Power IOCL Rest",
+    "address": "Express Highway, near Reliance Petrol Pump, Poicha, Gujarat 391745, India",
+    "latitude": 22.4689235687,
+    "longitude": 73.1144256592,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 18.09
+  },
+  {
+    "id": 183,
+    "name": "krishna auto fuels",
+    "address": "NH 12, Bor Khandi Khurd, Rajasthan 304021, India",
+    "latitude": 26.211905303,
+    "longitude": 75.8460953373,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 21.75
+  },
+  {
+    "id": 184,
+    "name": "Shastri Iti Agrsen Garden K Pass Laha",
+    "address": "shastri iti 5WVW+Q47, Lahar, Madhya Pradesh 477445, India",
+    "latitude": 26.194221138,
+    "longitude": 78.945254758,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 16.41
+  },
+  {
+    "id": 185,
+    "name": "EV FAST CHARGER SUKHAD",
+    "address": "Sukhad",
+    "latitude": 28.6750342908,
+    "longitude": 80.9603869261,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 15.33
+  },
+  {
+    "id": 186,
+    "name": "Hotel Rajmahal",
+    "address": "P698+76C, KHOTTADIH GRAM ROAD, Pandaveswar, Khottadih Gram, West Bengal 713378, India",
+    "latitude": 24.1181291209,
+    "longitude": 87.7962568402,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 24.89
+  },
+  {
+    "id": 187,
+    "name": "Green Peace EV Charging Station",
+    "address": "Sallibazar (Salyan)",
+    "latitude": 28.5049561799,
+    "longitude": 82.0257315445,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 19.98
+  },
+  {
+    "id": 188,
+    "name": "ionage application bpcl 30kw fast charge",
+    "address": "6R6W+R7H, Bor Khandi Khurd, Rajasthan 304021, India",
+    "latitude": 26.2119718989,
+    "longitude": 75.8458964131,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 22.63
+  },
+  {
+    "id": 189,
+    "name": "BPCL-MASANA EV CHARGING",
+    "address": "3V8H+G6 Gulabgarh, Haryana, India",
+    "latitude": 30.0662921167,
+    "longitude": 76.8780576667,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 18.21
+  },
+  {
+    "id": 190,
+    "name": "Tirupati Trans Sanwata Charging",
+    "address": "XW55+RX, Sanwata, Rajasthan 342312, India",
+    "latitude": 26.9583601095,
+    "longitude": 72.9095361139,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 20.11
+  },
+  {
+    "id": 191,
+    "name": "CREST fast/slow chargers",
+    "address": "Sukhna Lake side parking",
+    "latitude": 30.7462291086,
+    "longitude": 76.8089432415,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 15.56
+  },
+  {
+    "id": 192,
+    "name": "Ecoplug",
+    "address": "Opposite Sidcul Plot No. A NH 87, Sector IIE, Rudrapur, Kalyanpur, Uttarakhand 263153, India",
+    "latitude": 29.0001007216,
+    "longitude": 79.3997507329,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 23.97
+  },
+  {
+    "id": 193,
+    "name": "Jio Bp Mobility",
+    "address": "QHCG+759, Naya Bazar Chowk, Kali Bagh Colony, Bettiah, Pipra Pakri, Bihar 845438, India",
+    "latitude": 26.7715862804,
+    "longitude": 84.5750555769,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 21.3
+  },
+  {
+    "id": 194,
+    "name": "Jio Bp Chiloda",
+    "address": "4MQQ+V3J, Valad, Gujarat 382355, India",
+    "latitude": 23.1395922876,
+    "longitude": 72.6874720536,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 17.68
+  },
+  {
+    "id": 195,
+    "name": "Hotel Neel Gagan - CZ",
+    "address": "WHJ9+93, Shishod, Rajasthan 314011, India",
+    "latitude": 23.9305552283,
+    "longitude": 73.5682658347,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 19.82
+  },
+  {
+    "id": 196,
+    "name": "Hotel Maniraj",
+    "address": "VQ9G+65C, Udaipur Rd, near Miraj Company, Lal Madri, Rajasthan 313301, India",
+    "latitude": 24.8684463417,
+    "longitude": 73.7747482025,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 16.09
+  },
+  {
+    "id": 197,
+    "name": "[Xobolt] Indian Oil Malpura - (60kW)",
+    "address": "Main Circle, Malpura, Rajasthan",
+    "latitude": 26.2950078809,
+    "longitude": 75.3715142193,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 22.95
+  },
+  {
+    "id": 198,
+    "name": "S2 GO E GO For 2w/3w",
+    "address": "NH 46, Madhya Pradesh 473113, India",
+    "latitude": 24.862737781,
+    "longitude": 77.4697913602,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 18.18
+  },
+  {
+    "id": 199,
+    "name": "Nayara Petrol Pump Bakor Chowkadi",
+    "address": "9J47+2H6, Motipura-1, Gujarat 389232, India",
+    "latitude": 23.3567433108,
+    "longitude": 73.6142081022,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 20.47
+  },
+  {
+    "id": 200,
+    "name": "Jio Pulse Ujhani Charger",
+    "address": "2256+G33, Ujhani Bypass, Ujhani, Uttar Pradesh 243639, India",
+    "latitude": 28.0092654646,
+    "longitude": 79.0102821504,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 15.28
+  },
+  {
+    "id": 201,
+    "name": "Tata Power Babu Restaurant And Marriage Hall",
+    "address": "11, Siwan Byp, Siwan, Baisakhi, Bihar 841226, India",
+    "latitude": 26.2111745826,
+    "longitude": 84.3891201541,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 24.16
+  },
+  {
+    "id": 202,
+    "name": "Marriott Jaisalmer",
+    "address": "WV7X+QJX, Police Line, Jaisalmer, Kishan Ghat, Rajasthan 345001, India",
+    "latitude": 26.915405062,
+    "longitude": 70.8989788279,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 21.57
+  },
+  {
+    "id": 203,
+    "name": "Stone Gangsaw 7.2 Kw Ccs2",
+    "address": "GCWF+R96, Barauli, Rajasthan 328031, India",
+    "latitude": 26.5473249587,
+    "longitude": 77.4230029061,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 17.89
+  },
+  {
+    "id": 204,
+    "name": "Jio BP Mobility Centre",
+    "address": "QGFF+V45, Jhupa Khurd, Haryana 127046, India",
+    "latitude": 28.7745101805,
+    "longitude": 75.5225136504,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 19.75
+  },
+  {
+    "id": 205,
+    "name": "paramprem ev charging",
+    "address": "near by tanki wale hanumanji",
+    "latitude": 25.1392444231,
+    "longitude": 76.8820980797,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 16.23
+  },
+  {
+    "id": 206,
+    "name": "Volttic",
+    "address": "8MWH+634, Rupra, Madhya Pradesh 458880, India",
+    "latitude": 24.3452014466,
+    "longitude": 75.6776359926,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 23.01
+  },
+  {
+    "id": 207,
+    "name": "Pinaki",
+    "address": "D70, D-Type Road, NTPC Permanent Township, NTPC FARAKKA, Jagannathpur, West Bengal 732215, India",
+    "latitude": 24.8139697767,
+    "longitude": 87.949513467,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 18.33
+  },
+  {
+    "id": 208,
+    "name": "Kaurihar bazar Near Nawabganj Prayagraj",
+    "address": "HQ32+PH4, Madhopur Chandhan Urfghatampur, Uttar Pradesh 212412, India",
+    "latitude": 25.5535874751,
+    "longitude": 81.7503535375,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 20.61
+  },
+  {
+    "id": 209,
+    "name": "Pokhran Desert Resort",
+    "address": "WVJH+CH9, Pokhran, Rajasthan 345021, India",
+    "latitude": 26.9311484158,
+    "longitude": 71.8794463992,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 15.96
+  },
+  {
+    "id": 210,
+    "name": "JIO BP PULSE EV CHARGER",
+    "address": "sterling hotel ",
+    "latitude": 24.5864760374,
+    "longitude": 72.7249293824,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 24.72
+  },
+  {
+    "id": 211,
+    "name": "VIGSON DHABA",
+    "address": "7QPR+G7, Chhota Arjuna, Jharkhand 832101, India",
+    "latitude": 22.2869561605,
+    "longitude": 86.7909930646,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 22.18
+  },
+  {
+    "id": 212,
+    "name": "Siddharth Highway cottage and Restaurant",
+    "address": "Putalibazar 11, Jaisidanda, पुतलीबजार 33800, Nepal",
+    "latitude": 28.0799293627,
+    "longitude": 83.8360003156,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 19.49
+  },
+  {
+    "id": 213,
+    "name": "Krishna Pal Singh",
+    "address": "Unnamed Road, Behta Kalan, Uttar Pradesh 229201, India",
+    "latitude": 26.1581539598,
+    "longitude": 80.9087685496,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 16.53
+  },
+  {
+    "id": 214,
+    "name": "Adani Fast Charger 30kw Madai Riverside Lodge Satpura Tiger Reserve",
+    "address": "H4GV+HC Satpura tiger reserve (madhai entry gate), Sarangpur, Madhya Pradesh 461668, India",
+    "latitude": 22.5768254476,
+    "longitude": 78.144342117,
+    "is_fast_charger": true,
+    "power_kw": 0,
+    "cost_per_kwh": 18.77
+  }
+]
